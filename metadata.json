@@ -1,0 +1,6 @@
+{
+  "name": "Gerbang Ekspor Mandiraja",
+  "description": "Portal Kurasi & Fasilitasi Ekspor UMKM Kecamatan Mandiraja, Kabupaten Banjarnegara",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
